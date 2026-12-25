@@ -1,6 +1,6 @@
 # congress-trades
 
-Stock trades reported by members of the US House, read from the [official public reports](https://disclosures-clerk.house.gov/FinancialDisclosure) every hour.
+Stock trades reported by members of the US House, read from the [official public reports](https://disclosures-clerk.house.gov/FinancialDisclosure) about once an hour.
 
 - `data/house-YEAR.json`: every trade report on the official list for that year, newest first, each with a link to the original.
 - `data/checked.json`: when the official list was last looked at.
